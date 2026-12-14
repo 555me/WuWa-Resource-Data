@@ -729,6 +729,10 @@
                     },
                     "mainButton": {
                         "exitGameEntry": "1"
+                    },
+                    "gpuDriverPrompt": {
+                        "enabled": "1",
+                        "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
                     }
                 },
                 "RHIOptionSwitch": 1,
@@ -864,6 +868,10 @@
                     },
                     "mainButton": {
                         "exitGameEntry": "1"
+                    },
+                    "gpuDriverPrompt": {
+                        "enabled": "1",
+                        "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
                     }
                 },
                 "RHIOptionSwitch": 1,
@@ -978,6 +986,10 @@
                     },
                     "mainButton": {
                         "exitGameEntry": "1"
+                    },
+                    "gpuDriverPrompt": {
+                        "enabled": "1",
+                        "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
                     }
                 },
                 "RHIOptionSwitch": 1,
@@ -1057,6 +1069,10 @@
             },
             "mainButton": {
                 "exitGameEntry": "1"
+            },
+            "gpuDriverPrompt": {
+                "enabled": "1",
+                "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
             }
         },
         "fingerprints": [
