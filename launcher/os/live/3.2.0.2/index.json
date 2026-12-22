@@ -63,7 +63,6 @@
     },
     "crashInitSwitch": 1,
     "resourcesGray": {
-        "graySwitch": 1,
-        "grayUrl": "https://pc-launcher-gray-api-v3.kurogames.net/launcher/gray"
+        "graySwitch": 0
     }
 }
