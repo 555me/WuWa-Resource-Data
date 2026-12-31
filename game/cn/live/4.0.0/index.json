@@ -1092,9 +1092,6 @@
             "background": "55e70d83ec9d454ebb8d06e0cc2fc29c"
         }
     },
-    "resourcesGray": {
-        "graySwitch": 1,
-        "grayUrl": "https://pc-launcher-gray-api-v3.kurogames.com/launcher/gray"
-    },
+    "resourcesGray": null,
     "predownload": null
 }
